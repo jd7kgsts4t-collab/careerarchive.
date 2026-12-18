@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>나만의 커리어 아카이브 | 2026052215 김현아</title>
+<meta name="claude:search" content="대학교 1학년 학생의 커리어 디자인 수업 아카이브 페이지입니다. 지난 꿈과 키워드를 돌아보고, 커리어 목적을 정하고, 목표를 만들어 평가하고, 인터뷰와 특강으로 실험한 뒤 다짐을 정리하는 5단계로 구성되어 있습니다. 포트폴리오나 학습 기록 사이트와 비슷한 차분한 읽기용 페이지입니다.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700&display=swap">
+<style>
+:root{
+  --bg:#f6f7f9; --card:#ffffff; --fg:#1b2230; --muted:#5d667a; --line:#d9dde6;
+  --blue:#1d4f91; --tint:#e6eef9; --hl:#fff4cf;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){--bg:#10151f; --card:#18202e; --fg:#e8ecf4; --muted:#a2adc2; --line:#2b3547; --blue:#8db7f0; --tint:#1f2e47; --hl:#3a3216;}
+}
+:root[data-theme="dark"]{--bg:#10151f; --card:#18202e; --fg:#e8ecf4; --muted:#a2adc2; --line:#2b3547; --blue:#8db7f0; --tint:#1f2e47; --hl:#3a3216;}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.75 "Noto Sans KR",system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+main{max-width:720px;margin:0 auto;padding:0 20px 64px}
+h1,h2,blockquote{font-family:"Noto Serif KR","Nanum Myeongjo",serif}
+header{padding:56px 0 36px}
+header p{margin:0;color:var(--muted);font-size:15px}
+h1{font-size:34px;line-height:1.3;margin:8px 0 20px}
+blockquote{margin:28px 0 0;padding:22px 22px;background:var(--tint);border-left:4px solid var(--blue);font-size:21px;line-height:1.6;font-weight:600}
+blockquote small{display:block;margin-top:10px;font:400 14px/1.6 "Noto Sans KR",sans-serif;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 36px}
+nav a{padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--fg);text-decoration:none;font-size:14px;background:var(--card)}
+nav a:focus-visible,nav a:hover{border-color:var(--blue);color:var(--blue);outline:none}
+.step{position:relative;margin:0 0 44px;padding-left:28px;border-left:2px solid var(--line)}
+.step::before{content:attr(data-n);position:absolute;left:-15px;top:0;width:28px;height:28px;border-radius:50%;background:var(--blue);color:var(--bg);font:700 14px/28px "Noto Sans KR",sans-serif;text-align:center}
+h2{font-size:24px;line-height:1.4;margin:0 0 6px}
+.lead{margin:0 0 18px;color:var(--muted);font-size:15px}
+h3{font-size:16px;margin:24px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.chips li{padding:3px 11px;border-radius:6px;background:var(--card);border:1px solid var(--line);font-size:14px}
+.chips.k li{background:var(--tint);border-color:transparent;color:var(--blue);font-weight:500}
+.wrap{overflow-x:auto;margin:8px 0;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:540px;font-size:14px;line-height:1.55}
+th,td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--tint);font-weight:700}
+tr:last-child td{border-bottom:0}
+td.m{text-align:center;white-space:nowrap}
+tr.top td{background:var(--hl)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px 18px;margin:8px 0}
+.box p{margin:0 0 10px}.box p:last-child{margin:0}
+.q{color:var(--muted);font-size:14px}
+dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}
+dt{color:var(--blue);font-weight:700}dd{margin:0}
+.diary{font-family:"Noto Serif KR",serif;line-height:1.9}
+footer{color:var(--muted);font-size:13px;text-align:center;padding-top:8px}
+@media (max-width:480px){h1{font-size:28px}blockquote{font-size:18px}.step{padding-left:22px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <p>커리어디자인1</p>
+  <h1>나만의 커리어 아카이브</h1>
+  <p>2026052215 김현아</p>
+  <blockquote>“꾸준히 노력해 쌓은 전문성으로 지친 사람들에게 힘이 되어 주는 존재”<small>내가 정한 커리어의 목적</small></blockquote>
+</header>
+
+<nav aria-label="단계 바로가기">
+  <a href="#step1">나를 돌아보기</a>
+  <a href="#step2">커리어 목적</a>
+  <a href="#step3">목표 만들기</a>
+  <a href="#step4">커리어 실험</a>
+  <a href="#step5">정리와 다짐</a>
+</nav>
+
+<section class="step" id="step1" data-n="1">
+  <h2>나를 돌아보기</h2>
+  <p class="lead">미래의 실마리는 지금까지의 나에게 있다. 세 가지 관점에서 지난 시간을 적어 보았다.</p>
+  <h3>지금까지 가졌던 꿈</h3>
+  <ul class="chips"><li>작가</li><li>일러스트레이터</li><li>교사(미술, 영어)</li><li>약사</li><li>화장품연구원</li><li>바이오·화학 분야 연구원</li><li>코스메틱 기업 임원</li><li>패션회사 임원</li><li>회계사</li></ul>
+  <h3>마음속에 남아 있는 것</h3>
+  <ul class="chips"><li>열심히, 잘</li><li>후회하지 말자</li><li>영화 ‘리틀포레스트’</li><li>드라마 ‘슬기로운 의사생활’</li><li>쏜애플 - 은하</li><li>유치원 때 가장 친했던 친구</li></ul>
+  <h3>마음을 움직였던 뉴스</h3>
+  <ul class="chips"><li>오랜만에 온 친구의 연락</li><li>믿었던 친구들의 연애</li><li>세월호 참사</li><li>후배들이 준비한 수능 이벤트</li></ul>
+  <h3>뽑아낸 키워드</h3>
+  <ul class="chips k"><li>글쓰기·창작</li><li>가르침</li><li>화학·생명·뷰티</li><li>경영·리더십</li><li>전문성</li><li>노력</li><li>후회 없는 선택</li><li>힐링</li><li>사람 돕는 전문직</li><li>관계</li><li>우정</li><li>안전·책임</li><li>응원</li></ul>
+</section>
+
+<section class="step" id="step2" data-n="2">
+  <h2>커리어 목적 정하기</h2>
+  <p class="lead">무엇이 되고 싶은지보다 어떤 존재로 있고 싶은지를 먼저 정했다.</p>
+  <div class="box">
+    <p><strong>꾸준히 노력해 쌓은 전문성으로 지친 사람들에게 힘이 되어 주는 존재</strong></p>
+    <p class="q">바탕이 된 키워드: 노력, 후회 없는 선택, 힐링, 사람 돕는 전문직, 관계</p>
+  </div>
+</section>
+
+<section class="step" id="step3" data-n="3">
+  <h2>목표 만들기</h2>
+  <p class="lead">키워드 두 개를 곱해 하고 싶은 것을 만들고, 열정도와 행동이 떠오르는 정도로 평가했다.</p>
+  <div class="wrap">
+  <table>
+    <tr><th>키워드 조합</th><th>목표</th><th>설렘</th><th>행동</th><th>종합</th></tr>
+    <tr class="top"><td>전문성(회계사) × 노력</td><td>회계사 자격을 따서 전문가로 인정받기</td><td class="m">◎</td><td class="m">○</td><td class="m">◎</td></tr>
+    <tr><td>글쓰기 × 힐링</td><td>지친 사람에게 위로가 되는 에세이 쓰기</td><td class="m">○</td><td class="m">○</td><td class="m">○</td></tr>
+    <tr><td>가르침 × 응원</td><td>학생을 응원하는 선생님·멘토 되기</td><td class="m">○</td><td class="m">○</td><td class="m">○</td></tr>
+    <tr><td>뷰티 × 경영</td><td>내 코스메틱 브랜드 기획·운영하기</td><td class="m">○</td><td class="m">○</td><td class="m">○</td></tr>
+    <tr><td>화학·생명 × 사람 돕기</td><td>건강에 도움 되는 제품·약 연구하기</td><td class="m">○</td><td class="m">△</td><td class="m">△</td></tr>
+    <tr><td>안전·책임 × 전문성(회계)</td><td>공공 분야에서 투명한 재무로 신뢰 지키기</td><td class="m">○</td><td class="m">△</td><td class="m">△</td></tr>
+    <tr><td>우정 × 경영</td><td>오래된 친구와 함께 브랜드 만들기</td><td class="m">○</td><td class="m">△</td><td class="m">△</td></tr>
+  </table>
+  </div>
+  <p class="q">◎ 매우 높음, ○ 높음, △ 보통. 회계사 자격 취득이 열정도와 만족도 모두 가장 높았다.</p>
+</section>
+
+<section class="step" id="step4" data-n="4">
+  <h2>커리어 실험하기</h2>
+  <p class="lead">목표가 나에게 맞는지 직접 확인하기 위해 실험 계획을 세우고, 실제로 인터뷰와 특강을 경험했다.</p>
+  <h3>실험 계획</h3>
+  <div class="wrap">
+  <table>
+    <tr><th>확인할 포인트</th><th>실험 방법</th><th>도움을 줄 사람</th></tr>
+    <tr><td>CPA 준비 과정과 공부 방식이 나에게 맞는가</td><td>현직 회계사 인터뷰, 회계 스터디 참여</td><td>현직 회계사, 회계학 선배</td></tr>
+    <tr><td>공기업 재무·회계 업무와 준비 방법</td><td>직무 설명회, 현직자 인터뷰</td><td>취업지원팀, 공기업 재직 선배</td></tr>
+    <tr><td>위로가 되는 글을 꾸준히 쓸 수 있는가</td><td>월 1~2편 에세이, 교내 매체 기고</td><td>학생 매체 선배</td></tr>
+    <tr><td>후배를 돕는 일이 사명감을 주는가</td><td>멘토링 봉사, 후배 진로 인터뷰</td><td>고교 담임 선생님, 학과 멘토 선배</td></tr>
+    <tr><td>제품 기획·브랜딩이 즐거운가</td><td>서포터즈, 소규모 굿즈 기획</td><td>화장품 회사 현직자, 오래된 친구</td></tr>
+  </table>
+  </div>
+  <h3>역량 GAP 분석 (희망 직무: 회계사, 공공 분야 재무)</h3>
+  <div class="wrap">
+  <table>
+    <tr><th>필요 역량</th><th>목표</th><th>방법</th><th>기간</th></tr>
+    <tr><td>회계·세법 전문지식</td><td>CPA 1차 합격</td><td>교내 준비반과 독학</td><td>2년 6개월</td></tr>
+    <tr><td>전산회계·엑셀</td><td>전산회계 1급</td><td>인강 후 응시</td><td>6개월</td></tr>
+    <tr><td>영어</td><td>토익 900점 이상</td><td>학원·스터디</td><td>1년</td></tr>
+    <tr><td>설명·소통</td><td>어려운 내용을 쉽게 전달</td><td>학생 매체 기고, 발표</td><td>상시</td></tr>
+    <tr><td>윤리의식·책임감</td><td>회계윤리를 사례에 적용</td><td>감사·윤리 과목, 부정 사례 스터디</td><td>3~4학년</td></tr>
+  </table>
+  </div>
+
+  <h3>실험 기록 ① 한양대 출신 회계사님 인터뷰</h3>
+  <div class="box">
+    <p>팀원들과 함께 질문을 준비하고 답변을 정리하는 과정이 정말 재미있었다. 인터뷰 전까지는 회계사를 자격증만 따면 고소득과 안정이 따라오는 직업이라고 막연하게 생각했는데, 현실적인 이야기를 들으면서 내가 좋은 면만 보고 있었다는 것을 깨달았다.</p>
+    <p>특히 안정적으로 일하고 싶은 사람에게는 회계사가 맞지 않을 수 있다는 말씀이 가장 기억에 남았다. 나는 안정성을 기준으로 CPA와 공기업을 비교해 왔는데, 회계사는 자격증이 있어도 스스로 고객을 확보하고 수입을 만들어야 하는 직업이라는 것을 알게 되었다. 그래서 여러 사람을 만나고 다양한 경험 속에서 나에게 맞는 길을 직접 찾아가는 사람이 되고 싶다는 목표가 생겼다.</p>
+    <p class="q">아쉬웠던 점: 준비한 질문에만 집중해 후속 질문을 잇지 못했고, 10개의 질문 중 핵심의 우선순위를 정하지 못했다. 다음에는 면담의 목적을 먼저 정하고 유연하게 대화하고 싶다.</p>
+  </div>
+
+  <h3>실험 기록 ② 삼일회계법인 특강</h3>
+  <div class="box">
+    <p>가장 기억에 남은 것은 세무사님께서 시험에 열 번 정도 도전한 끝에 합격하셨다는 이야기였다. 합격까지 걸린 시간보다 포기하지 않고 계속 도전했다는 점이 크게 다가왔고, 내가 커리어 목적의 키워드로 적었던 ‘노력’이 결국 전문가를 만드는 힘이라는 것을 실감했다.</p>
+  </div>
+</section>
+
+<section class="step" id="step5" data-n="5">
+  <h2>정리와 다짐</h2>
+  <p class="lead">실험으로 확인한 것을 바탕으로 앞으로의 방향을 정리했다.</p>
+  <h3>커리어 디자인 캔버스</h3>
+  <div class="box">
+    <dl>
+      <dt>목표</dt><dd>회계사 자격 취득, 공공 분야에서 투명한 재무로 신뢰 지키기</dd>
+      <dt>핵심 활동</dt><dd>회계·세법 공부, 스터디 참여, 현직자 인터뷰, 인턴 지원</dd>
+      <dt>핵심 자원</dt><dd>경영학 전공 지식, 꾸준함, 글쓰기 능력</dd>
+      <dt>홍보 활동</dt><dd>공부 기록 에세이·블로그, 교내 학생 매체 기고</dd>
+      <dt>얻는 것</dt><dd>전문가로서의 신뢰, 안정적인 수입, 사람을 돕는 보람</dd>
+      <dt>감수할 것</dt><dd>놀고 쉬는 시간, 수면, 당장의 수입</dd>
+    </dl>
+  </div>
+  <h3>선택의 기로에서 스스로에게 한 질문</h3>
+  <div class="box">
+    <p class="q">이것은 신념을 따르는 행동인가, 두려워서 하는 행동인가?</p>
+    <p>불안도 있지만, 노력해서 후회 없이 해 보겠다는 신념이 더 크다.</p>
+    <p class="q">이 선택으로 나는 활력이 생기는가?</p>
+    <p>목표를 떠올리면 힘이 솟는다.</p>
+  </div>
+  <h3>수업을 마치며</h3>
+  <div class="box">
+    <p>진로는 하나의 정답을 정하는 것이 아니라 실험하고 점검하며 계속 다듬어 가는 것이라는 점을 배웠다. 다음 학기에는 회계 스터디에 가입하고, 학생 매체에 에세이를 기고하면서 회계사라는 목표와 글쓰기라는 또 다른 목표를 함께 실험해 보려 한다. 좋은 면만 보지 않고 직접 듣고 부딪혀 보며 나만의 커리어를 계속 디자인해 나가고 싶다.</p>
+  </div>
+</section>
+<footer>2026052215 김현아</footer>
+</main>
+</body>
+</html>
